@@ -128,7 +128,7 @@ The first element (`car`) of `a` and `ab` must be the same.
 
     conj(..., ...);
 
-The previous two `Goal`s must both succeed (`conj` is short for `conjoin` and can be read as "and").
+The previous two `Goal`s must both succeed (`conj` is short for `conjoin` and can be read as "and"). You can also create "or" goals with `gulava.Goals.disj`.
 
     new DelayedGoal(...)
 
