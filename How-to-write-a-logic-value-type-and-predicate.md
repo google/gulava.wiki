@@ -1,0 +1,1 @@
+The [`gulava.Cons`](https://github.com/google/gulava/blob/master/java/gulava/Cons.java) type represents a list and has a few simple predicates defined for it. This page uses `Cons` and the `append` predicate to describe how to create a value type and a simple predicate for it.
