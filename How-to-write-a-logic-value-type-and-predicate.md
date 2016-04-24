@@ -141,7 +141,7 @@ You can see the results of some `append` invocations by adding them to "java/gul
 ```java
 System.out.println("\nTry append");
 Goal append = Cons.O.append(a, b, Cons.s(1, 2, 3, 4));
-print(append.run(Subst.EMPTY), 10, a, b);
+print(append.run(Subst.EMPTY), 10, dump, a, b);
 ```
 
 The output will be something like:
